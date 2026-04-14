@@ -1,0 +1,101 @@
+[[STRUMPACK]]
+arch = "aarch64"
+git-tree-sha1 = "502c4f6006ca24822feb19067224daa43af39819"
+os = "macos"
+
+    [[STRUMPACK.download]]
+    sha256 = "835e4b5030f660c7b65de7e64cf42b28533e5211a2b59e732a59b8660aecbb30"
+    url = "https://github.com/JuliaBinaryWrappers/STRUMPACK_jll.jl/releases/download/STRUMPACK-v8.0.0+0/STRUMPACK.v8.0.0.aarch64-apple-darwin.tar.gz"
+[[STRUMPACK]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "72b840bfe1a1395d2683c8243b0369d862601e2d"
+libc = "glibc"
+os = "linux"
+
+    [[STRUMPACK.download]]
+    sha256 = "18bef57a4200127fdf9654420256c5e315b990b7cbc4b5abe8e2ffa8f634507b"
+    url = "https://github.com/JuliaBinaryWrappers/STRUMPACK_jll.jl/releases/download/STRUMPACK-v8.0.0+0/STRUMPACK.v8.0.0.aarch64-linux-gnu-cxx11.tar.gz"
+[[STRUMPACK]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "024006cc4a097e5f69ec36e014899228f1300eb7"
+libc = "musl"
+os = "linux"
+
+    [[STRUMPACK.download]]
+    sha256 = "ce7d1fa82b98f4fa1e28511c46cd1a96017719ca7115d87aed194e902714e42f"
+    url = "https://github.com/JuliaBinaryWrappers/STRUMPACK_jll.jl/releases/download/STRUMPACK-v8.0.0+0/STRUMPACK.v8.0.0.aarch64-linux-musl-cxx11.tar.gz"
+[[STRUMPACK]]
+arch = "aarch64"
+git-tree-sha1 = "9a7a77b42ac181bf08c23484102d8dcb08b1a226"
+os = "freebsd"
+
+    [[STRUMPACK.download]]
+    sha256 = "54b1fe6ffe9153cb5fa5ca32038136c49bda78024ffb451f3f4d31fc8e88aa11"
+    url = "https://github.com/JuliaBinaryWrappers/STRUMPACK_jll.jl/releases/download/STRUMPACK-v8.0.0+0/STRUMPACK.v8.0.0.aarch64-unknown-freebsd.tar.gz"
+[[STRUMPACK]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "e22e2823db8d406ae0d0ded14d23ba3570edfddd"
+libc = "glibc"
+os = "linux"
+
+    [[STRUMPACK.download]]
+    sha256 = "54b61ca90586fd2cd3784cc0b0980168c1853bc286eaf7dddbfc89979dd0651d"
+    url = "https://github.com/JuliaBinaryWrappers/STRUMPACK_jll.jl/releases/download/STRUMPACK-v8.0.0+0/STRUMPACK.v8.0.0.powerpc64le-linux-gnu-cxx11.tar.gz"
+[[STRUMPACK]]
+arch = "riscv64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "4b80b6a547fe0d8542402b45c3afec7b6536d4c3"
+libc = "glibc"
+os = "linux"
+
+    [[STRUMPACK.download]]
+    sha256 = "c78a153a86fca4d35f21d4b850494486055a50732d71af2a5f012294256857e8"
+    url = "https://github.com/JuliaBinaryWrappers/STRUMPACK_jll.jl/releases/download/STRUMPACK-v8.0.0+0/STRUMPACK.v8.0.0.riscv64-linux-gnu-cxx11.tar.gz"
+[[STRUMPACK]]
+arch = "x86_64"
+git-tree-sha1 = "cc9851dd0699ead723ed415e0a3adb3efec1de4f"
+os = "macos"
+
+    [[STRUMPACK.download]]
+    sha256 = "1d5112ff5830150e4935ff193d82ed1a502d8824228beb00427fc36bea987d86"
+    url = "https://github.com/JuliaBinaryWrappers/STRUMPACK_jll.jl/releases/download/STRUMPACK-v8.0.0+0/STRUMPACK.v8.0.0.x86_64-apple-darwin.tar.gz"
+[[STRUMPACK]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "f198a60f48e27980ac05776aea72124e7edd8614"
+libc = "glibc"
+os = "linux"
+
+    [[STRUMPACK.download]]
+    sha256 = "d3b435e21ad395aabec8fa647cbbdd2e46d4b0aad33598b75c656276477a30ac"
+    url = "https://github.com/JuliaBinaryWrappers/STRUMPACK_jll.jl/releases/download/STRUMPACK-v8.0.0+0/STRUMPACK.v8.0.0.x86_64-linux-gnu-cxx11.tar.gz"
+[[STRUMPACK]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ed4782fa60194b7f2927cf5f52facce9e5c56052"
+libc = "musl"
+os = "linux"
+
+    [[STRUMPACK.download]]
+    sha256 = "20f97708012ac3d3f8548c1e20c0a2235d96dfe5c0043c17971257e56807e91d"
+    url = "https://github.com/JuliaBinaryWrappers/STRUMPACK_jll.jl/releases/download/STRUMPACK-v8.0.0+0/STRUMPACK.v8.0.0.x86_64-linux-musl-cxx11.tar.gz"
+[[STRUMPACK]]
+arch = "x86_64"
+git-tree-sha1 = "a806513d7689ac9bf5ce107750a9f37c60e95c42"
+os = "freebsd"
+
+    [[STRUMPACK.download]]
+    sha256 = "4327453bf864d5ef69b51b1b2e786e99b8c1663e0769919f2ca9f2ea0a393fe6"
+    url = "https://github.com/JuliaBinaryWrappers/STRUMPACK_jll.jl/releases/download/STRUMPACK-v8.0.0+0/STRUMPACK.v8.0.0.x86_64-unknown-freebsd.tar.gz"
+[[STRUMPACK]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "a2cc6f0659e69791be58d2862096d9fb60ac2917"
+os = "windows"
+
+    [[STRUMPACK.download]]
+    sha256 = "35523dd51f7d0deb251b196206c450a280cdb0976f1b70ee9c9640bc11cfe343"
+    url = "https://github.com/JuliaBinaryWrappers/STRUMPACK_jll.jl/releases/download/STRUMPACK-v8.0.0+0/STRUMPACK.v8.0.0.x86_64-w64-mingw32-cxx11.tar.gz"
